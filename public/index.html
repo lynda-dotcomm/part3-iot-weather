@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IoT Weather Monitor</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>IoT Weather Monitor</h1>
+    <button id="fetchBtn" type="button">Fetch Now</button>
+    <p id="status"></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Timestamp</th>
+          <th>Temperature (°C)</th>
+          <th>Humidity (%)</th>
+          <th>Source</th>
+        </tr>
+      </thead>
+      <tbody id="readingsBody"></tbody>
+    </table>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
